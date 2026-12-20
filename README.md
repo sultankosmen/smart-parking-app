@@ -1,22 +1,3 @@
-<<<<<<< HEAD
-# smart_parking
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
 # Smart Parking App
 
 A Flutter-based smart parking application designed to simplify parking space monitoring and management through a user-friendly interface.
@@ -25,7 +6,7 @@ A Flutter-based smart parking application designed to simplify parking space mon
 
 Smart Parking is a mobile application concept that aims to make parking management more accessible and efficient. Users can explore parking facilities and view parking space availability, while parking administrators can manage their assigned parking facilities.
 
-The project is developed with Flutter and Dart, with a focus on clean UI design, role-based access, and maintainable application structure.
+The project is developed with Flutter and Dart, focusing on user-friendly design, role-based access, and maintainable application structure.
 
 ## Features
 
@@ -174,4 +155,3 @@ Computer Engineer
 ---
 
 *Developed as a Smart Parking application project.*
->>>>>>> 8353641dd6dcd2a5723bc9af2cdf054b0af4f38e
